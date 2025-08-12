@@ -37,7 +37,6 @@ body {
 }
 
 .article{
-    /* float: left; */
     padding: 20px;
     border: 1px solid black;
     align-items: center;
@@ -55,7 +54,7 @@ body {
 }
 
 .aside{
-    /* float: right; */
+    padding: 20px;
     margin-left: 10px;
     border: 1px solid black;
     align-items: center;
@@ -106,15 +105,13 @@ body {
 }
 
 footer{
-    /* margin-top: 5px;
-    margin-bottom: 5px; */
+    margin-top: 5px;
     border: 1px solid black;
     align-items: center;
     display: inline-block;
     justify-content: center;
     text-align: center;
     position: relative;
-    /* padding: 20px; */
     height: 12.5vh;
     width: 100vw;
     display: flex;  
@@ -125,8 +122,6 @@ footer{
 @media screen and (max-width: 600px) {
     .sectionLeft{
         display:none;
-        /* width: 100%;
-        height: auto; */
     }
     .sectionRight {
         width: 100vw;
@@ -142,22 +137,4 @@ footer{
     .aside {
         display:none;
     }
-    /* .article, .aside {
-        width: 100%;
-        height: auto;
-    }
-    
-    .sectionRight {
-        width: 100%;
-        height: auto;
-    }
-    
-    .nav, .pageHeader, footer {
-        width: 100%;
-    }
-    
-    .aside {
-        position: static;
-        margin-top: 10px;
-    } */
 }
